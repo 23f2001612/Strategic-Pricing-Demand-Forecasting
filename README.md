@@ -1,121 +1,186 @@
 # Strategic Pricing and Demand Forecasting to Overcome Supply–Demand Imbalances
 
-This repository contains my capstone project for the **Business Data Management (BDM)** course under the IIT Madras Online BS Degree Program.  
-The project applies data-driven analysis to solve real-world pricing and inventory problems faced by a small manufacturing business.
+This repository contains my **Business Data Management (BDM) Capstone Project** completed as part of the **IIT Madras BS Degree Program**.
+
+The project applies data-driven business analytics to identify pricing, inventory, and production planning challenges in a real family-owned manufacturing business and proposes practical, evidence-based recommendations using Microsoft Excel.
 
 ---
 
-## Project Overview
+# Project Overview
 
-The project studies **Heer Aata Chakki**, a family-run flour mill in Punjab, India, operating with manual record-keeping and intuitive decision-making.
+This project studies **Heer Aata Chakki**, a family-run flour mill in Punjab, India, serving local households and retailers for over two decades.
 
-Despite steady demand, the business faced:
-- Chronic overstocking of slow-moving products
-- Underproduction of high-demand items
-- Inconsistent pricing and weak profit margins
-- Working capital being locked in excess inventory
+The business manages **17 Stock Keeping Units (SKUs)** across flours, grains, pulses, and spices. Although customer demand remained relatively stable, pricing decisions, inventory management, and production planning were largely experience-based rather than data-driven.
 
-Using **13 months of real operational data**, this project develops practical pricing and demand-aligned production strategies.
+Using **13 months of operational data**, this project identifies operational inefficiencies and develops practical strategies to improve profitability and inventory management.
 
 ---
 
-## Objectives
+# Business Problems Identified
 
-- Identify supply–demand mismatches across products (SKUs)
-- Analyze pricing effectiveness and profit margins
-- Detect overstocking patterns and inventory inefficiencies
-- Apply demand forecasting concepts using historical data
-- Propose **SMART, implementable business recommendations**
+The analysis identified four major operational issues:
 
----
-
-## Data Description
-
-- **Source**: Handwritten daily registers from the business owner  
-- **Period Covered**: October 2023 – November 2024  
-- **Records**: ~3,800 rows  
-- **SKUs**: 17 products (flours, grains, spices)
-
-### Key Variables
-- Production quantity
-- Sales quantity
-- Opening and closing inventory
-- Unit cost and selling price
-- Revenue, profit, profit margin
-- Overstock flags
-
-All data was manually digitized and cleaned in Excel.
+- Inventory imbalance caused by chronic overstocking of selected products.
+- Low profit margins on specific SKUs.
+- Revenue concentration among a small number of products.
+- Production planning that does not account for seasonal demand patterns.
 
 ---
 
-## Methodology
+# Project Objectives
 
-The analysis was performed entirely in **Microsoft Excel**, keeping the solution practical and usable for a small business.
-
-Techniques used:
-- Data cleaning and normalization
-- Pivot table aggregation
-- Profit margin analysis
-- ABC (Pareto) classification
-- Production vs sales mismatch analysis
-- Seasonal trend analysis using heatmaps
-- Inventory overstock flagging rules
-- Scenario-based pricing adjustments
-
-No external software or automation tools were used.
+- Diagnose inventory inefficiencies across all SKUs.
+- Evaluate pricing strategy and profit margins.
+- Compare production quantities with actual sales.
+- Identify seasonal demand trends.
+- Develop SMART, data-driven business recommendations.
 
 ---
 
-## Key Insights
+# Dataset Description
 
-- **78% of revenue** came from just two products, but they received only **55% of production capacity**
-- Some SKUs were overstocked for **120+ days**, locking significant working capital
-- Low-margin products (9–11%) were dragging overall profitability
-- Clear seasonal patterns existed but were not used in planning
-- Uniform production policies caused inefficiency across diverse SKUs
-
----
-
-## Recommendations
-
-- SKU-wise safety stock limits
-- Markup-based pricing corrections for low-margin products
-- Demand-aligned production scheduling
-- ABC-based production prioritization
-- Simple Excel forecasting and dashboard for daily decision-making
-
-Simulation showed:
-- ~15% reduction in excess inventory
-- ~3–4% improvement in gross margins
+- **Business:** Heer Aata Chakki
+- **Data Source:** Primary operational records digitized from the business
+- **Study Period:** October 2023 – November 2024
+- **Duration:** 13 Months
+- **Records:** 4,193 daily transaction records
+- **Products:** 17 SKUs
 
 ---
 
-## Repository Structure
+# Dataset Variables
 
+The dataset contains:
+
+- Date
+- Product (SKU)
+- Opening Inventory
+- Closing Inventory
+- Production Quantity
+- Quantity Sold
+- Unit Raw Material Cost
+- Unit Filtration Cost
+- Unit Overhead Cost
+- Unit Selling Price
+- Revenue
+- Cost of Goods Sold (COGS)
+- Profit
+- Overstock Flag
+
+---
+
+# Data Preparation
+
+The entire dataset was cleaned and standardized in Microsoft Excel.
+
+The preprocessing included:
+
+- Filtering records to a consistent 13-month period.
+- Standardizing column names.
+- Computing Revenue and Profit using consistent formulas.
+- Creating an Overstock Flag based on inventory and sales.
+- Incorporating overhead costs for accurate margin calculations.
+
+---
+
+# Descriptive Statistics
+
+- **4,193** daily transaction records analyzed.
+- **17** unique SKUs.
+- **₹84.9 lakh** total revenue analyzed.
+- **₹12.5 lakh** total profit generated.
+- **14.7%** average profit margin.
+- **₹32.34/kg** average selling price.
+
+---
+
+# Methodology
+
+The project was completed entirely using **Microsoft Excel**.
+
+Techniques used include:
+
+- Data Cleaning
+- Pivot Tables
+- Pivot Charts
+- Descriptive Statistics
+- Profit Margin Analysis
+- Production vs Sales Analysis
+- Inventory Analysis
+- Overstock Flagging
+- ABC (Pareto) Revenue Classification
+- Seasonal Trend Analysis
+- Business Recommendation Framework
+
+---
+
+# Key Findings
+
+The analysis revealed that:
+
+- Wheat Flour and Rice Flour together contribute approximately **47% of total revenue**.
+- Chana Dal Flour, Coriander Powder, and Sooji remain overstocked for approximately **119–140 days** each year.
+- Rice Flour, Garam Masala, and Chana Dal Flour record the lowest average profit margins.
+- Production consistently exceeds sales for several major products.
+- Spice sales peak during **October–November**, while flour sales soften during **May–June**.
+- Production planning does not adequately respond to seasonal demand patterns.
+
+---
+
+# Business Recommendations
+
+The project recommends:
+
+- Implement SKU-specific safety stock limits.
+- Review pricing strategy for low-margin products.
+- Align production planning with actual demand.
+- Introduce bundled offerings for selected B-class products.
+- Build a live Excel dashboard for operational monitoring.
+- Rationalize consistently low-performing SKUs where appropriate.
+
+---
+
+# Repository Structure
+
+```text
 ├── Proposal.pdf
 ├── Mid_Term_Report.pdf
 ├── Final_Term_Report.pdf
+├── Strategic_Pricing_and_Demand_Forecasting.pptx
 ├── README.md
+```
 
 ---
 
-## Tools Used
+# Tools Used
 
-- Microsoft Excel (primary tool)
-- Pivot Tables, Charts, Conditional Formatting
-- Manual data digitization
-
----
-
-## Disclaimer
-
-This project uses real business data shared with permission.  
-All recommendations are **business-specific** and provided strictly for academic and learning purposes.
+- Microsoft Excel
+- Pivot Tables
+- Pivot Charts
+- Excel Formulas
+- Conditional Formatting
+- Manual Data Digitization
 
 ---
 
-## Author
+# Limitations
 
-**Harry**  
-IIT Madras – BS Degree Program  
-Business Data Management Capstone
+The analysis is based on historical operational data from a single business and does not account for external market conditions, competitor pricing, inflation, or other macroeconomic factors.
+
+---
+
+# Disclaimer
+
+This project uses real business data shared with permission for academic purposes.
+
+The findings and recommendations are specific to the studied business and are intended solely for educational and analytical purposes.
+
+---
+
+# Author
+
+**Harry**
+
+**IIT Madras – BS Degree Program**
+
+**Business Data Management (BDM) Capstone Project**
